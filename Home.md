@@ -1,0 +1,3 @@
+Welcome to the RhythmBang wiki!
+
+Here you'll be able to find everything about the game. If something you want to know more about isn't here, [open an issue](https://github.com/ComputerElite/RhythmBang-docs/issues).
