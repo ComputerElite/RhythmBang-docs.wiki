@@ -17,7 +17,7 @@ top number (power): The projectory of the cubes -(t^power)
 bottom number (height): The y position the cube will jump to
 
 ## Drive
-Life fever mode in other games. For the duration of the event all normal and manual cubes will turn into drive cubes. If the player hits all cubes they get extra points. 2x the points they got from the hit cubes
+Like fever mode in other games. For the duration of the event all normal and manual cubes will turn into drive cubes. If the player hits all cubes they get extra points. 2x the points they got from the hit cubes
 
 ## BG Flash
 Flashes the Background4
