@@ -5,6 +5,7 @@
 |precision|Subdivision of the beats. Bottom left. Affects all beat related operations|
 |playhead|the red line at the middle of the map editor|
 
+## Keybinds
 |keybind|function|notes|
 |-------|--------|-----|
 |click  |place cube at playhead|-|
