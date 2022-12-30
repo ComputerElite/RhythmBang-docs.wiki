@@ -1,7 +1,7 @@
 ## Multipliers
 |modifier|score multiplier|effect|
 |--------|----------------|------|
-|one life|1x|gives you one change. If you miss, you fail|
+|one life|1x|Gives you one chance. If you miss, you fail|
 |manual|1x|Makes all cubes manual cubes. You'll have to shoot your laser manually|
 |slower|.8x|Slows the song down to .75x|
 |faster|1.1x|Speeds the song up to 125x|
