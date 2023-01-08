@@ -1,0 +1,2 @@
+## Copy events from one difficulty to another
+This tool can be found [here](https://computerelite.github.io/tools/RhythmBang/EventCopier.html). Zip your song, load the song, copy the events, download and add back to your custom songs folder
