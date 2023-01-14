@@ -18,4 +18,6 @@ You can change following textures with skins.
 |ship|ship.png|-|
 
 ## Creating Skins
+**You can download the default skin [here](https://github.com/ComputerElite/RhythmBang-docs/raw/main/RB_DefaultSkin.zip) and then edit it.**
+
 To Create skins create a new folder in `RhythmBang_Data/Skins` with the name of your skin. In that folder create all the textures you want to change with the filenames listed above. Every texture which isn't in the skins uses the default one. You can select your skin from the games settings under the Customize section.
