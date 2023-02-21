@@ -11,6 +11,7 @@
 |click  |place cube at playhead|-|
 |right click  |select object|-|
 |ctrl + right click|select multiple objects|-|
+|shift + right click|select consecutive multiple objects|-|
 |tab|jump to selected object time|-|
 |scroll|scroll through beats|scrolls based on selected precision|
 |shift + scroll|adjust precision|-|
