@@ -21,7 +21,7 @@ To find your songs bpm and offset you can use [ArrowVortex](https://arrowvortex.
 4. Select one of the list and press `Apply BPM`
 
 ## Importing the song to RhythmBang
-In Steam right click RhythmBang -> manage -> show local files. Then go into `RhythmBang_Data/CustomSongs` and paste the zip file there.
+In Steam right click RhythmBang -> manage -> show local files. Then go into `CustomSongs` and paste the zip file there.
 When you start RhythmBang your song will appear in the song selection.
 
 ## Opening the map editor
