@@ -4,7 +4,7 @@
 |one life|1x|Gives you one chance. If you miss, you fail|
 |manual|1x|Makes all cubes manual cubes. You'll have to shoot your laser manually|
 |slower|.8x|Slows the song down to .75x|
-|faster|1.1x|Speeds the song up to 125x|
+|faster|1.1x|Speeds the song up to 1.25x|
 |no fail|0x/1x|If you fail the song you can continue playing. However your score won't get submitted and you won't get any more points|
 
 ## Scoring
