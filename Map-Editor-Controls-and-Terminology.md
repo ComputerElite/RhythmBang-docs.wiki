@@ -6,4 +6,4 @@
 |playhead|the red line at the middle of the map editor|
 
 ## Keybinds
-Keybinds can be found in game
+Keybinds can be found in game in the pause menu of the map editor.
